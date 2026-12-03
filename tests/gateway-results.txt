@@ -1,0 +1,49 @@
+PASS read-only startup
+PASS MCP initialize and brand
+PASS MCP initialized notification
+PASS MCP tools/list 11 tools
+PASS MCP ping
+PASS Host validation
+PASS Origin validation
+PASS GET /mcp rejected
+PASS file read
+PASS PNG MCP image payload
+PASS image outside workspace denied
+PASS image sensitive path denied
+PASS invalid PNG denied
+PASS oversize PNG denied
+PASS symlink PNG denied
+PASS metadata
+PASS outside workspace denied
+PASS sensitive file denied
+PASS symlink escape denied
+PASS hardlink denied
+PASS FIFO denied
+PASS listing filters secret links and special files
+PASS content search
+PASS secret content search denied
+PASS read-only write denied
+PASS read-only shell denied
+PASS unknown argument rejected
+PASS write profile startup
+PASS create directory
+PASS create file
+PASS overwrite requires observation
+PASS edit with observation
+PASS observation reuse denied
+PASS stale observation denied
+PASS append
+PASS move without overwrite
+PASS move to existing path denied
+PASS write outside denied
+PASS write sensitive denied
+PASS write profile shell denied
+PASS full-control startup
+PASS Bash command cwd/output
+PASS Bash nonzero exit
+PASS Bash timeout
+PASS Bash outside cwd denied
+PASS audit allow and deny records
+PASS audit excludes content/commands
+PASS outside source unchanged
+RESULT 48 passed, 0 failed

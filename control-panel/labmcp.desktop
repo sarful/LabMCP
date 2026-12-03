@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LabMCP
+Comment=LabMCP Ubuntu Control Panel - Developed by Sarful Hassan
+Exec=labmcp-ui
+Icon=labmcp
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true

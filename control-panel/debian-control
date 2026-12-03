@@ -1,0 +1,10 @@
+Package: labmcp-control-panel
+Version: 0.5.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: labmcp (>= 0.1.0), python3, python3-tk, xdg-utils
+Maintainer: Sarful Hassan <labmcp@localhost>
+Description: Responsive graphical control panel for LabMCP Linux gateway
+ DPI-aware navigation, workspace selection, local process ownership,
+ permissions, resource monitoring and tunnel readiness diagnostics.

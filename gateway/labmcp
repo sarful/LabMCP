@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+case "${1:-help}" in
+ start) shift; exec node /usr/lib/labmcp/gateway.mjs "$@" ;;
+ version|--version) echo 'LabMCP Ubuntu Preview 0.5.0 (unofficial DeskMCP-derived edition)' ;;
+ status) shift; curl --fail --silent --show-error "http://127.0.0.1:${1:-8765}/health"; printf '\n' ;;
+ help|--help|-h) echo 'labmcp start [--workspace /absolute/project/path] [--profile read-only|workspace-write|full-control] [--port 8765]'; echo 'labmcp status [port]'; echo 'labmcp version'; echo 'Stop the foreground gateway with Ctrl+C. Never start with sudo.' ;;
+ *) echo 'Unknown command; run labmcp help' >&2; exit 2 ;;
+esac

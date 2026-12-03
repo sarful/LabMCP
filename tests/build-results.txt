@@ -1,0 +1,2 @@
+dpkg-deb: building package 'labmcp' in '/tmp/lab05/build-check/LabMCP_0.5.0_all.deb'.
+dpkg-deb: building package 'labmcp-control-panel' in '/tmp/lab05/build-check/LabMCP_Control_Panel_0.5.0_all.deb'.

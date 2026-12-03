@@ -1,0 +1,8 @@
+PASS 2.0 scaling 1440x940 all 9 pages (wide)
+PASS 2.0 scaling 1240x860 all 9 pages (wide)
+PASS 2.0 scaling 1024x768 all 9 pages (wide)
+PASS 2.0 scaling 835x710 all 9 pages (rail)
+PASS 2.0 scaling 820x620 all 9 pages (rail)
+PASS 2.0 scaling 440x520 all 9 pages (compact)
+PASS 2.0 scaling 420x440 all 9 pages (compact)
+RESULT 534 assertions passed
